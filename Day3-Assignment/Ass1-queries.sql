@@ -104,4 +104,4 @@ SELECT users.*, department_name
 FROM users
 LEFT JOIN departments
 ON users.department_id = departments.department_id
-ORDER BY department_name ASC;
+ORDER BY department_name  ASC;
